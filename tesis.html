@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concientización sobre el Bullying</title>
+
+    <!-- Fuente y librería de íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        /* ==== ESTILOS GENERALES ==== */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #f6f2f8;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            color: white;
+            text-align: center;
+            padding: 4rem 2rem;
+        }
+
+        header h1 {
+            margin-bottom: 0.5rem;
+            font-size: 3rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        nav {
+            background-color: #5a189a;
+            text-align: center;
+            padding: 0.7rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffd6ff;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 3rem auto;
+            padding: 2rem;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s ease;
+        }
+
+        section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        section p, section li {
+            font-weight: bold;
+        }
+
+        h2 {
+            color: #6a11cb;
+            font-size: 40px;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+
+        /* ==== SECCIÓN DE VALORES ==== */
+        .valores {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .valor {
+            flex: 1 1 250px;
+            margin: 1rem;
+        }
+
+        .valor i {
+            font-size: 3rem;
+            color: #6a11cb;
+            margin-bottom: 1rem;
+            transition: transform 0.3s ease;
+        }
+
+        .valor:hover i {
+            transform: scale(1.2);
+            color: #2575fc;
+        }
+
+        .valor h3 {
+            color: #5a189a;
+        }
+
+        /* ==== CARRUSEL MÁS PEQUEÑO (250x250) ==== */
+        .carrusel {
+            position: relative;
+            width: 250px;       
+            height: 250px;
+            margin: 2rem auto;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        .carrusel-imagenes {
+            display: flex;
+            transition: transform 0.6s ease-in-out;
+        }
+
+        .carrusel-imagenes img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        .carrusel-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(90,24,154,0.7);
+            border: none;
+            color: white;
+            font-size: 1.4rem;
+            padding: 0.3rem 0.6rem;
+            cursor: pointer;
+            border-radius: 50%;
+        }
+
+        .carrusel-btn:hover {
+            background-color: rgba(37,117,252,0.8);
+        }
+
+        .btn-prev { left: 8px; }
+        .btn-next { right: 8px; }
+
+        #nombreIntegrante {
+            text-align: center;
+            font-weight: bold;
+            color: #5a189a;
+            margin-top: 0.8rem;
+            font-size: 0.9rem;
+        }
+
+        /* ==== FOOTER ==== */
+        footer {
+            background: linear-gradient(135deg, #6a11cb, #5a189a);
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        /* ==== RESPONSIVE ==== */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            .valores {
+                flex-direction: column;
+            }
+            .carrusel {
+                width: 200px;
+                height: 200px;
+            }
+            .carrusel-imagenes img {
+                width: 200px;
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Concientización sobre el Bullying</h1>
+    <p>Promoviendo el respeto, la empatía y la unión entre los estudiantes del tercer ciclo del Complejo Educativo Jorge Lardé.</p>
+</header>
+
+<nav>
+    <a href="#definicion">Definición</a>
+    <a href="#valores">Valores</a>
+    <a href="#causas">Causas</a>
+    <a href="#consecuencias">Consecuencias</a>
+    <a href="#integrantes">Integrantes</a>
+</nav>
+
+<section id="definicion">
+    <h2>¿Qué es el Bullying?</h2>
+    <p>
+        El bullying o acoso escolar es una conducta repetida de violencia física, verbal o psicológica ejercida entre estudiantes.
+        Este fenómeno genera miedo, aislamiento y un ambiente escolar negativo, afectando el desarrollo emocional y académico de quienes lo padecen.
+        La concientización busca romper el silencio, fomentar la empatía y construir entornos seguros donde todos se sientan valorados.
+    </p>
+</section>
+
+<section id="valores">
+    <h2>Valores Fundamentales para Erradicar el Bullying</h2>
+    <div class="valores">
+        <div class="valor">
+            <i class="fa-solid fa-heart"></i>
+            <h3>Empatía</h3>
+            <p>Comprender y respetar los sentimientos de los demás ayuda a construir relaciones positivas.</p>
+        </div>
+        <div class="valor">
+            <i class="fa-solid fa-handshake"></i>
+            <h3>Respeto</h3>
+            <p>Reconocer el valor de cada persona fortalece la convivencia escolar y social.</p>
+        </div>
+        <div class="valor">
+            <i class="fa-solid fa-people-group"></i>
+            <h3>Solidaridad</h3>
+            <p>Apoyar a quien lo necesita y no ser cómplice del silencio es clave para detener el acoso.</p>
+        </div>
+    </div>
+</section>
+
+<section id="causas">
+    <h2>Causas del Bullying</h2>
+    <ul>
+        <li>Falta de orientación emocional en el hogar.</li>
+        <li>Entornos familiares o sociales violentos.</li>
+        <li>Deseo de poder o reconocimiento entre pares.</li>
+        <li>Baja autoestima y falta de empatía.</li>
+        <li>Influencia negativa de redes sociales y medios.</li>
+    </ul>
+</section>
+
+<section id="consecuencias">
+    <h2>Consecuencias del Bullying</h2>
+    <p>
+        Las víctimas de bullying pueden experimentar ansiedad, depresión, bajo rendimiento académico, aislamiento social y en casos graves, pensamientos autodestructivos.
+        El acoso también afecta a los agresores, que desarrollan problemas de convivencia y conducta antisocial.
+        La comunidad educativa debe actuar de manera conjunta para prevenir y erradicar este problema.
+    </p>
+</section>
+
+<section id="integrantes">
+    <h2 style="text-align: center;">Integrantes del Grupo de Tesis</h2>
+
+    <div class="carrusel">
+        <button class="carrusel-btn btn-prev"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="carrusel-imagenes">
+            <!-- Sustituye las rutas de las imágenes por tus fotos -->
+            <img src="img/1.png" alt="Integrante 1">
+            <img src="img/2.png" alt="Integrante 2">
+            <img src="img/3.png" alt="Integrante 3">
+            <img src="img/4.png" alt="Integrante 4">
+            <img src="img/5.png" alt="Integrante 5">
+            <img src="img/6.png" alt="Integrante 6">
+        </div>
+        <button class="carrusel-btn btn-next"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <p id="nombreIntegrante" style="font-weight: bold;"></p>
+</section>
+
+<footer>
+    <p>Proyecto de concientización elaborado por Alumnos de segundo año de bachillerato sección "A" — Complejo Educativo Jorge Lardé — 2025</p>
+</footer>
+
+<!-- ==== ANIMACIONES Y CARRUSEL ==== -->
+<script>
+    // Animación de aparición al hacer scroll
+    const secciones = document.querySelectorAll('section');
+    function mostrarSeccion() {
+        const scrollY = window.scrollY + window.innerHeight * 0.9;
+        secciones.forEach(sec => {
+            if (scrollY > sec.offsetTop) {
+                sec.classList.add('visible');
+            }
+        });
+    }
+    window.addEventListener('scroll', mostrarSeccion);
+    window.addEventListener('load', mostrarSeccion);
+
+    // ==== CARRUSEL JS ====
+    const carrusel = document.querySelector('.carrusel-imagenes');
+    const imgs = document.querySelectorAll('.carrusel-imagenes img');
+    const prevBtn = document.querySelector('.btn-prev');
+    const nextBtn = document.querySelector('.btn-next');
+    const nombreIntegrante = document.getElementById('nombreIntegrante');
+    let index = 0;
+
+    const nombres = [
+        "Thamara Antonio",
+        "Johana Flores",
+        "Gustavo Martínez",
+        "Alicia Flores",
+        "Steven Escobar",
+        "Anthony Mendoza"
+    ];
+
+    function mostrarImagen() {
+        carrusel.style.transform = `translateX(${-index * 100}%)`;
+        nombreIntegrante.textContent = nombres[index];
+    }
+
+    nextBtn.addEventListener('click', () => {
+        index = (index + 1) % imgs.length;
+        mostrarImagen();
+    });
+
+    prevBtn.addEventListener('click', () => {
+        index = (index - 1 + imgs.length) % imgs.length;
+        mostrarImagen();
+    });
+
+    // Cambio automático cada 4 segundos
+    setInterval(() => {
+        index = (index + 1) % imgs.length;
+        mostrarImagen();
+    }, 4000);
+</script>
+
+</body>
+</html>
